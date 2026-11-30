@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DinoBudino/ryumon-releases/main/ryumon.svg" width="88" alt="">
+  <img src="https://raw.githubusercontent.com/DinoBudino/Ryumon/main/ryumon.svg" width="88" alt="">
 </p>
 
 <h1 align="center">ryūmon</h1>
@@ -29,7 +29,7 @@ Your PC's projects on your phone: files, git, terminal, databases, previews and 
 
 **Windows 10 or 11**
 
-[Download RyumonSetup.exe](https://github.com/DinoBudino/ryumon-releases/releases/latest/download/RyumonSetup.exe), open it and follow the steps. It asks once for permission to let your phone through the Windows firewall.
+[Download RyumonSetup.exe](https://github.com/DinoBudino/Ryumon/releases/latest/download/RyumonSetup.exe), open it and follow the steps. It asks once for permission to let your phone through the Windows firewall.
 
 Windows may say *"Windows protected your PC"*, because the setup is not signed yet: choose **More info**, then **Run anyway**.
 
@@ -38,14 +38,14 @@ Windows may say *"Windows protected your PC"*, because the setup is not signed y
 Open a terminal and paste:
 
 ```
-curl -fsSL https://github.com/DinoBudino/ryumon-releases/releases/latest/download/install-linux.sh | bash
+curl -fsSL https://github.com/DinoBudino/Ryumon/releases/latest/download/install-linux.sh | bash
 ```
 
 It installs for your user (no root), starts by itself with your session, and asks once about the firewall if yours is on.
 
 ## 2. Install the app on your phone (Android 8 or later)
 
-On the phone, [download ryumon.apk](https://github.com/DinoBudino/ryumon-releases/releases/latest/download/ryumon.apk) and open it. Android asks to allow installing apps from your browser the first time: allow it, then install.
+On the phone, [download ryumon.apk](https://github.com/DinoBudino/Ryumon/releases/latest/download/ryumon.apk) and open it. Android asks to allow installing apps from your browser the first time: allow it, then install.
 
 ## 3. Pair them
 
@@ -73,4 +73,4 @@ Everything stays between your phone and your PC. Ryūmon has no servers and no a
 
 ---
 
-All versions and their changes: [releases](https://github.com/DinoBudino/ryumon-releases/releases).
+All versions and their changes: [releases](https://github.com/DinoBudino/Ryumon/releases).
